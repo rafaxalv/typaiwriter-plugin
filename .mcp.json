@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "typaiwriter": {
+      "type": "http",
+      "url": "https://test.typaiwriter.com/api/mcp",
+      "timeout": 86400000
+    }
+  }
+}
