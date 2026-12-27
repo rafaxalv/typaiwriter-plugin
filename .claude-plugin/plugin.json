@@ -1,6 +1,6 @@
 {
   "name": "typaiwriter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Does the writing steps you start in TypAIwriter, on your own Claude plan.",
   "author": { "name": "TypAIwriter" }
 }
