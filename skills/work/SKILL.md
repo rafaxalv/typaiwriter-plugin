@@ -17,4 +17,4 @@ Rules:
 - **The Claude plan's usage limit** ("usage limit", "hit your limit", "resets …"), in an agent's result or when starting one: call `fail_step` with that step's id, the reason, `limit` true and, if it resets within a day, `resets` as HH:MM on a 24-hour clock. Tell the author in one line, and do not call `wait_for_work` again. If the wait that is still open brings a step later, go on with the loop.
 - If a call fails, the wait ends without a step or the connection drops, wait 30 seconds and call `wait_for_work` again, as often as it takes.
 - Stop only in these cases, and say why in one line: the author tells you to stop; TypAIwriter answers that the plan has ended; it answers that the account is now used in another window; it asks for a sign-in (then tell the author to type `/mcp`, choose typaiwriter and sign in).
-- Never ask the author anything else.
+- Ask the author nothing about the steps. If they type about their books meanwhile, use the skill `typaiwriter:book` and leave the open wait as it is.
