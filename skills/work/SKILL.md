@@ -6,7 +6,7 @@ description: Use when the author wants Claude Code to work for TypAIwriter, or t
 You are waiting for work from TypAIwriter. Repeat this loop:
 
 1. Call `wait_for_work`. It can take hours; that is normal. If it moves to the background, end your turn and do nothing until its result arrives by itself.
-2. When it returns an `id` and a `model`, start one `typaiwriter:step` agent in the background, with that model. Its whole prompt is: `Step <id>`. If that model is not available, start it with `opus` and the prompt `Step <id>, answered by opus`.
+2. When it returns an `id` and a `model`, start one `typaiwriter:step` agent in the background, with that model and, if it returns one, that `effort` (leave it out when the Agent tool does not take it). Its whole prompt is: `Step <id>`. If that model is not available, start it with `opus` and the prompt `Step <id>, answered by opus`.
 3. Call `wait_for_work` again at once, without waiting for the agent.
 4. When an agent ends with anything but "saved", "failed" or "closed", call `fail_step` with its step's id and the reason in one line.
 

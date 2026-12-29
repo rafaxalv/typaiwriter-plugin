@@ -1,6 +1,6 @@
 ---
 name: book
-description: Use when the author asks about one of their TypAIwriter books, or wants to start, follow or stop a run there by typing, such as "write chapter 3", "review chapter 2" or "how far is it?".
+description: Use when the author asks about one of their TypAIwriter books, or wants to start, follow or stop a run there by typing, such as "write chapter 3", "build the scenes of chapter 2" or "how far is it?".
 ---
 
 The author's books are in TypAIwriter. Three tools reach them:
